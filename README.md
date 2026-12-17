@@ -12,6 +12,19 @@ A full list of the hackathons the MariaDB Foundation has taken part in, with the
 
 ## Hackathon resources
 
+### Constructor University, autumn 2026
+
+From September to December 2026, the MariaDB Foundation ran a tutorial assignment inside two existing courses at
+Constructor University in Bremen, Germany: a bachelor course and a master's capstone. Student teams picked one of
+twenty MariaDB feature areas and wrote a tutorial someone else could follow. 47 tutorials were handed in, covering 14
+of the areas. Seven findings became bug reports, and two became merged pull requests to MariaDB's own repositories.
+
+- **All 47 tutorials:** [constructor-2026](constructor-2026/), grouped by feature area, with a CSV of which area each
+  one covers and what came out of it.
+- **The assignment:** [the twenty areas and the evaluation
+  prompt](https://mariadb.org/bachelor_hackathon_2026-09/), ready to hand out in another course.
+- **Blog:** [From Students to Contributors](https://mariadb.org/students-learned-mariadb-and-contributed-back/)
+
 ### Junction 2026
 
 At [Junction 2026](https://2026.hackjunction.com/) in Espoo, Finland, on 13–15 November 2026, the MariaDB Foundation
